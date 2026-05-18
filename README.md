@@ -1,11 +1,6 @@
 # Prédiction du Défaut de Remboursement de Prêt (Loan Default Prediction)
 
-## ENSA Tanger · Année académique 2024–2025
 
-### Membres du groupe
-- Abdourhman Mohammed Alhendi
-- Bekkari Amr
-- Badr Ameur EL Idrissi
 
 ---
 
